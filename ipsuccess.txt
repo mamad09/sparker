@@ -26,14 +26,7 @@
 104.17.140.226#TW Taipei
 104.17.135.76#TW Taipei
 104.16.137.24#TW Taipei
-16.162.10.198#HK Hongkong
-47.243.182.23#HK Hongkong
-47.76.218.163#HK Hongkong
-168.138.46.67#JP Osaka
-150.230.7.216#JP Osaka
 140.83.86.166#JP Osaka
-132.226.7.217#JP Tokyo
-158.101.80.84#JP Tokyo
 172.64.229.150#JP Tokyo
 172.64.229.161#JP Tokyo
 172.64.229.162#JP Tokyo
@@ -41,59 +34,9 @@
 172.64.229.240#JP Tokyo
 172.64.229.54#JP Tokyo
 172.64.229.75#JP Tokyo
-168.138.194.74#JP Tokyo
-108.162.198.18#JP Tokyo
-108.162.198.10#JP Tokyo
-108.162.198.6#JP Tokyo
-108.162.198.1#JP Tokyo
-108.162.198.4#JP Tokyo
-108.162.198.7#JP Tokyo
-108.162.198.19#JP Tokyo
-108.162.198.5#JP Tokyo
-108.162.198.15#JP Tokyo
-108.162.198.12#JP Tokyo
-108.162.198.3#JP Tokyo
-108.162.198.13#JP Tokyo
-108.162.198.16#JP Tokyo
-108.162.198.11#JP Tokyo
-108.162.198.9#JP Tokyo
-108.162.198.2#JP Tokyo
-108.162.198.8#JP Tokyo
-108.162.198.17#JP Tokyo
-108.162.198.14#JP Tokyo
-152.67.203.34#KR Inchon
-8.213.133.87#KR Inchon
-138.2.122.191#KR Inchon
 172.67.202.10#NL Amsterdam
 172.67.230.149#NL Amsterdam
 172.67.241.36#NL Amsterdam
-8.219.1.169#SG Singapore
-168.138.184.172#SG Singapore
-47.74.157.194#SG Singapore
-138.2.95.33:17465#SG Singapore
-34.143.159.175:443#SG Singapore
-213.35.107.73:443#SG Singapore
-158.178.229.178:443#SG Singapore
-108.162.192.7#SG Singapore
-108.162.192.6#SG Singapore
-162.159.0.4#SG Singapore
-172.64.32.3#SG Singapore
-108.162.192.8#SG Singapore
-162.159.0.1#SG Singapore
-162.159.0.5#SG Singapore
-172.64.32.7#SG Singapore
-162.159.0.8#SG Singapore
-162.159.0.3#SG Singapore
-172.64.32.2#SG Singapore
-108.162.192.3#SG Singapore
-162.159.0.6#SG Singapore
-172.64.32.9#SG Singapore
-172.64.32.6#SG Singapore
-108.162.192.4#SG Singapore
-172.64.32.8#SG Singapore
-108.162.192.1#SG Singapore
-108.162.192.9#SG Singapore
-162.159.0.7#SG Singapore
 104.16.117.180#US Los Angeles
 104.17.16.210#US Los Angeles
 104.17.163.172#US Los Angeles
@@ -123,9 +66,6 @@
 162.159.254.133#US Los Angeles
 162.159.254.159#US Los Angeles
 162.159.255.25#US Los Angeles
-162.159.38.45#US Los Angeles
-172.64.40.192#US Los Angeles
-172.64.40.51#US Los Angeles
 172.64.89.214#US Los Angeles
 104.16.142.237#US San Jose
 104.16.22.30#US San Jose
@@ -152,15 +92,9 @@
 104.29.124.126#US San Jose
 141.101.114.41#US San Jose
 141.101.115.211#US San Jose
-162.159.12.133#US San Jose
-162.159.33.201#US San Jose
-162.159.61.103#US San Jose
 172.64.155.147#US San Jose
-172.64.48.74#US San Jose
-172.64.49.103#US San Jose
 172.64.66.74#US San Jose
 190.93.245.21#US San Jose
-198.41.194.6#US San Jose
 23.227.60.69#US San Jose
 8.47.69.206#US San Jose
 8.47.69.68#US San Jose
